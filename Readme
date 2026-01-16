@@ -1,0 +1,56 @@
+Number Guessing Game (Python)
+
+This is a simple Python-based number guessing game where the computer randomly selects a number between 1 and 100, and the player tries to guess it. After each guess, the program provides hints to guide the player until the correct number is found.
+
+🧠 How It Works
+
+The program generates a random number using Python’s random module.
+
+The user inputs guesses from the keyboard.
+
+If the guess is higher than the target number, the program asks for a lower number.
+
+If the guess is lower, it asks for a higher number.
+
+The game continues until the correct number is guessed.
+
+Finally, the program displays the total number of attempts taken.
+
+✨ Features
+
+Random number generation
+
+User-friendly hints (Higher / Lower)
+
+Attempt counter
+
+Beginner-friendly logic
+
+🛠️ Technologies Used
+
+Python 3
+
+random module
+
+▶️ How to Run
+
+Make sure Python is installed on your system.
+
+Run the file using:
+
+python guessing_game.py
+
+
+Enter numbers until you guess the correct one.
+
+📚 Purpose
+
+This project is created for practicing:
+
+Loops
+
+Conditional statements
+
+User input handling
+
+Basic Python programming concepts
